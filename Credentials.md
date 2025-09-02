@@ -1,10 +1,15 @@
 Refer to https://developers.google.com/identity/protocols/oauth2 for more information.
 
+# Directions
+
+1. Create Credentials
+1. Help me choose: Application Data > Service Account
+
 # Breakdown
 
 Good question — and the answer depends on **how your service will run and who (or what) needs to access it.**
 
-Looking at [[Google’s OAuth 2.0 credential types](https://developers.google.com/identity/protocols/oauth2)](https://developers.google.com/identity/protocols/oauth2), here’s the breakdown relevant to your case (document + email services, mostly automation, no end-users):
+Looking at [Google’s OAuth 2.0 credential types](https://developers.google.com/identity/protocols/oauth2), here’s the breakdown relevant to your case (document + email services, mostly automation, no end-users):
 
 ---
 
